@@ -142,7 +142,7 @@ window.PS_CONFIG = {
   nextRoundOverride: {
     kicker: { pl: 'Przerwa świąteczna', en: 'Holiday break' },
     name:   { pl: 'Wesołych Świąt — do zobaczenia w 2027!', en: 'Merry Christmas — see you in 2027!' },
-    note:   { pl: 'Nowe sezony WRC i LMU ogłosimy na Discordzie', en: 'New WRC and LMU seasons will be announced on Discord' },
+    note:   { pl: 'Nowe sezony rajdowe i LMU ogłosimy na Discordzie', en: 'New rally and LMU seasons will be announced on Discord' },
     date:   ''
   },
 
