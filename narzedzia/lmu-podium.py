@@ -54,6 +54,9 @@ AUTA = [  # nazwa pliku wynikowego, plik auta z gry, tor w tle
  ('lmu-lexus-2',       '87_26_AKKO74271960', 'qatarwec'),     # Akkodis #87
  ('lmu-lamborghini-1', '60_24_IRONDCDFC07B', 'spawec'),       # Iron Lynx #60
  ('lmu-lamborghini-2', '85_24_IRON243EA520', 'monzawec'),     # Iron Dames #85
+ # LMP2 (Oreca 07) — goście w klasie LMP2 ELMS
+ ('lmu-oreca-1',       '28_26_IDEC52704256', 'fujiwec'),      # IDEC Sport #28
+ ('lmu-oreca-2',       '18_26_IDEC78043241', 'spawec'),       # IDEC Sport #18
  # „Custom Team" — własny zespół z gry (czarne malowanie z numerem 397)
  ('lmu-corvette-custom',    '397_26_Z06GT3R', 'monzawec'),
  ('lmu-bmw-custom',         '397_26_BMW',     'spawec'),
@@ -65,6 +68,7 @@ AUTA = [  # nazwa pliku wynikowego, plik auta z gry, tor w tle
  ('lmu-mustang-custom',     '397_26_MUSTANG', 'fujiwec'),
  ('lmu-lexus-custom',       '397_26_LEXUS',   'interlagoswec'),
  ('lmu-lamborghini-custom', '397_24_HURACAN', 'sebringwec'),
+ ('lmu-oreca-custom',       '397_26ELMS_ORECA07', 'silverstoneelms'),
 ]
 W, H = 1400, 788
 tla = {}

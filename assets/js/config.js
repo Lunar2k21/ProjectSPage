@@ -32,24 +32,38 @@ window.PS_CONFIG = {
       id: 'wrc',
       image: 'wrc',                        // assets/img/hero/wrc-{1280,1920,2560}.webp
       kicker: { pl: 'EA Sports WRC · Sezon 15', en: 'EA Sports WRC · Season 15' },
-      title:  { pl: 'Rajdy w czterech<br>dywizjach', en: 'Rally across four<br>divisions' },
-      desc:   { pl: 'Siedem rund, 182 kierowców, klasyfikacje od Rookie po PSR1.',
-                en: 'Seven rounds, 182 drivers, classes from Rookie up to PSR1.' },
+      title:  { pl: 'Sezon 15<br>zakończony', en: 'Season 15<br>is a wrap' },
+      desc:   { pl: 'Siedem rund i 182 kierowców. Klasyfikacja końcowa i wyniki każdego rajdu czekają w wynikach.',
+                en: 'Seven rounds, 182 drivers. Final standings and every rally are on the results page.' },
       actions: [
-        { label: { pl: 'Zapisz się', en: 'Sign up' }, href: 'https://forms.gle/djYKmgeQmg75uitF9', primary: true, external: true },
-        { label: { pl: 'Wyniki sezonu', en: 'Season standings' }, href: '#wyniki' }
+        { label: { pl: 'Klasyfikacja końcowa', en: 'Final standings' }, href: 'wyniki.html?champ=wrc', primary: true },
+        { label: { pl: 'Archiwum sezonów', en: 'Season archive' },
+          href: 'https://docs.google.com/spreadsheets/d/1fLWQQbc7HStSIGq3NQbhQQgR-bZWzC19oCcl4MD0iA8/edit', external: true }
       ]
     },
     {
-      id: 'lmu',
-      image: 'lmu',
-      kicker: { pl: 'Le Mans Ultimate · Seasonal Cup · Sezon 1', en: 'Le Mans Ultimate · Seasonal Cup · Season 1' },
-      title:  { pl: 'Sześć rund,<br>dwie klasy', en: 'Six rounds,<br>two classes' },
-      desc:   { pl: 'LMGT3 i LMP2 ELMS. Start 2 października w Spa, co dwa tygodnie o 19:00.',
-                en: 'LMGT3 and LMP2 ELMS. Lights out 2 October at Spa, every two weeks at 19:00.' },
+      /* Podziękowania po sezonie + przerwa świąteczna */
+      id: 'wrc-dzieki',
+      image: 'wrc-dzieki',
+      kicker: { pl: 'EA Sports WRC · Przerwa świąteczna', en: 'EA Sports WRC · Holiday break' },
+      title:  { pl: 'Dziękujemy<br>za ten sezon!', en: 'Thank you<br>for this season!' },
+      desc:   { pl: 'Za każdy odcinek, każdą rundę i wspólne wieczory. Robimy przerwę na święta — o kolejnym sezonie dowiesz się na Discordzie.',
+                en: 'For every stage, every round and every evening together. We are taking a holiday break — news about the next season will land on Discord.' },
       actions: [
-        { label: { pl: 'Zapisz się', en: 'Sign up' }, href: 'https://www.thesimgrid.com/championships/27647', primary: true, external: true },
-        { label: { pl: 'Zapowiedź sezonu', en: 'Season preview' }, href: 'artykuly/lmu-seasonal-cup/' }
+        { label: { pl: 'Dołącz na Discordzie', en: 'Join on Discord' }, href: 'https://discord.gg/R3Tu68jWwK', primary: true, external: true }
+      ]
+    },
+    {
+      /* Le Mans Ultimate między sezonami — społeczność i otwarte lobby */
+      id: 'lmu',
+      image: 'lmu-hypercar',
+      kicker: { pl: 'Le Mans Ultimate · Społeczność', en: 'Le Mans Ultimate · Community' },
+      title:  { pl: 'Hypercary, GT3<br>i otwarte lobby', en: 'Hypercars, GT3<br>and open lobbies' },
+      desc:   { pl: 'Seasonal Cup za nami. Między sezonami jeździmy razem w otwartych lobby — terminy i zaproszenia na Discordzie.',
+                en: 'The Seasonal Cup is done. Between seasons we race together in open lobbies — dates and invites on Discord.' },
+      actions: [
+        { label: { pl: 'Dołącz na Discordzie', en: 'Join on Discord' }, href: 'https://discord.gg/R3Tu68jWwK', primary: true, external: true },
+        { label: { pl: 'Klasyfikacja Seasonal Cup', en: 'Seasonal Cup standings' }, href: 'wyniki.html?champ=lmu' }
       ]
     },
     {
@@ -123,7 +137,14 @@ window.PS_CONFIG = {
 
   /* Ręczne nadpisanie paska rundy. Zostaw puste name, żeby strona
      sama wybrała najbliższą rundę z kalendarza powyżej. */
-  nextRoundOverride: { name: '', note: '', date: '' },
+  /* Przerwa świąteczna: zamiast rundy pasek pokazuje ogłoszenie.
+     Po przerwie wystarczy wyczyścić name (name: ''). */
+  nextRoundOverride: {
+    kicker: { pl: 'Przerwa świąteczna', en: 'Holiday break' },
+    name:   { pl: 'Wesołych Świąt — do zobaczenia w 2027!', en: 'Merry Christmas — see you in 2027!' },
+    note:   { pl: 'Nowe sezony WRC i LMU ogłosimy na Discordzie', en: 'New WRC and LMU seasons will be announced on Discord' },
+    date:   ''
+  },
 
   /* ---------------------------------------------------------------
      4. HUB ODNOŚNIKÓW
@@ -141,10 +162,8 @@ window.PS_CONFIG = {
     {
       title: { pl: 'EA Sports WRC', en: 'EA Sports WRC' },
       links: [
-        { label: { pl: 'Klub Racenet', en: 'Racenet club' }, href: 'https://racenet.com/ea_sports_wrc/clubs/3358' },
         { label: { pl: 'Arkusz wyników — Sezon 15', en: 'Results sheet — Season 15' },
           href: 'https://docs.google.com/spreadsheets/d/1J8lfQ3qvBeook9-UVQQSu8xf7pYBDv7FcCve7VJEmNw/edit' },
-        { label: { pl: 'Formularz zgłoszeniowy', en: 'Entry form' }, href: 'https://forms.gle/djYKmgeQmg75uitF9' },
         { label: { pl: 'Archiwum sezonów', en: 'Season archive' },
           href: 'https://docs.google.com/spreadsheets/d/1fLWQQbc7HStSIGq3NQbhQQgR-bZWzC19oCcl4MD0iA8/edit' }
       ]
@@ -153,9 +172,7 @@ window.PS_CONFIG = {
       title: { pl: 'Le Mans Ultimate', en: 'Le Mans Ultimate' },
       links: [
         { label: { pl: 'Profil społeczności', en: 'Community profile' }, href: 'https://www.thesimgrid.com/communities/project-simracing' },
-        { label: { pl: 'Seasonal Cup — Sezon 1', en: 'Seasonal Cup — Season 1' }, href: 'https://www.thesimgrid.com/championships/27647', tag: { pl: 'zapisy', en: 'sign-up' } },
         { label: { pl: 'Klasyfikacja Seasonal Cup', en: 'Seasonal Cup standings' }, href: 'https://www.thesimgrid.com/championships/27647/standings' },
-        { label: { pl: 'RaceControl', en: 'RaceControl' }, href: 'https://www.racecontrol.gg/' },
         { label: { pl: 'Archiwum — Sezon 0', en: 'Archive — Season 0' }, href: 'https://www.thesimgrid.com/championships/22373' }
       ]
     },
@@ -342,6 +359,7 @@ window.PS_CONFIG = {
         'mustang':      ['lmu-mustang-1', 'lmu-mustang-2'],
         'lexus':        ['lmu-lexus-1', 'lmu-lexus-2'],
         'lamborghini':  ['lmu-lamborghini-1', 'lmu-lamborghini-2'],
+        'oreca':        ['lmu-oreca-1', 'lmu-oreca-2'],          // LMP2 (Oreca 07)
 
         /* model + zespół (słowa z kolumny „Zespół”) — prawdziwe malowanie */
         'corvette tf sport':        ['lmu-corvette-1', 'lmu-corvette-2'],
@@ -357,6 +375,7 @@ window.PS_CONFIG = {
         'lexus akkodis':            ['lmu-lexus-1', 'lmu-lexus-2'],
         'lamborghini iron lynx':    ['lmu-lamborghini-1'],
         'lamborghini iron dames':   ['lmu-lamborghini-2'],
+        'oreca idec':               ['lmu-oreca-1'],             // IDEC Sport #28
 
         /* „Custom Team” — własny zespół z gry, czarne malowanie z numerem 397 */
         'corvette custom team':     ['lmu-corvette-custom'],
@@ -368,7 +387,8 @@ window.PS_CONFIG = {
         'mclaren custom team':      ['lmu-mclaren-custom'],
         'mustang custom team':      ['lmu-mustang-custom'],
         'lexus custom team':        ['lmu-lexus-custom'],
-        'lamborghini custom team':  ['lmu-lamborghini-custom']
+        'lamborghini custom team':  ['lmu-lamborghini-custom'],
+        'oreca custom team':        ['lmu-oreca-custom']
       }
     }
   },

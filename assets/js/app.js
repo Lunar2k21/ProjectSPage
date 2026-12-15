@@ -336,6 +336,19 @@ function renderNextRound () {
   var box = $('#nrLista');
   if (!box) return;
 
+  /* Ogłoszenie zamiast rundy (np. przerwa świąteczna) — config.js,
+     nextRoundOverride. Bez daty nie ma odliczania. */
+  var ov = CFG.nextRoundOverride || {};
+  if (txt(ov.name) && !ov.date) {
+    serieNaPasku = [];
+    box.innerHTML = '<div class="nr nr--ogloszenie" style="--kolor:var(--orange)"><div class="nr__co">' +
+      '<p class="mono nr__kick"><span class="nr__stan">' + esc(txt(ov.kicker) || t('next.kicker')) + '</span></p>' +
+      '<p class="nr__nazwa">' + esc(txt(ov.name)) + '</p>' +
+      (txt(ov.note) ? '<p class="mono nr__potem">' + esc(txt(ov.note)) + '</p>' : '') +
+      '</div></div>';
+    return;
+  }
+
   serieNaPasku = PS.stanSerii().filter(function (s) { return s.glowna; });
 
   if (!serieNaPasku.length) {
