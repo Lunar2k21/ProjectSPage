@@ -69,19 +69,19 @@ Po sezonie obfitującym w wyniki niższe od oczekiwań dobrze na mazurskich szut
 
 Rajd Polski to także „domknięcie” rywalizacji w klasyfikacji zespołowej. Co prawda różnice między teamami ze ścisłej czołówki były już duże, ale zawodnicy musieli dać z siebie wszystko, aby dowieźć wyniki do mety. Wyniki Rajdu Polski i całego sezonu omawiamy w kolejności miejsc zajętych w klasyfikacji generalnej.
 
-| Sezon | Zespół | Rajd Polski |
-|---|---|---|
-| 1. | RacersPL | 2. miejsce |
-| 2. | SRC | 3. miejsce, 82 pkt |
-| 3. | Maczeta Racing | 108 pkt |
-| 4. | Purple Sector | 4. miejsce, 77 pkt |
-| 5. | Almost Pro Rally Team | 30 pkt |
-| 6. | AdBlue Rally Team | 47 pkt |
-| 7. | Lewy-3-Drzewo | 45 pkt |
-| 8. | Instinct Motorsport | 34 pkt |
-| 9. | Automobilklub Chełmski | 14 pkt |
-| 10. | MEGA WACKI | 11 pkt |
-| 11. | ODCINA | - |
+| Sezon | Zespół | Rajd Polski | Punkty w Polsce |
+|---|---|---|---|
+| 1. | RacersPL | 2. | 95 |
+| 2. | SRC | 3. | 82 |
+| 3. | Maczeta Racing | 1. | 108 |
+| 4. | Purple Sector | 4. | 77 |
+| 5. | Almost Pro Rally Team | 8. | 30 |
+| 6. | AdBlue Rally Team | 5. | 47 |
+| 7. | Lewy-3-Drzewo | 6. | 45 |
+| 8. | Instinct Motorsport | 7. | 34 |
+| 9. | Automobilklub Chełmski | 9. | 14 |
+| 10. | MEGA WACKI | 10. | 11 |
+| 11. | ODCINA | - | - |
 
 Zwycięzcą zespołowym ostatniego sezonu został team RacersPL. Mimo że nie dominował w końcowych rajdach, przewaga zbudowana na samym początku sezonu oraz równe i nadal bardzo wysokie zdobycze punktowe pozwoliły AdamRacerowi, Thomie oraz MaxxeR-owi pokonać drugi team klasyfikacji o ponad 80 pkt. W Rajdzie Polski zajęli drugą pozycję.
 
